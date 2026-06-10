@@ -5,8 +5,7 @@ CS student @ HTW Dresden · Working Student @ Infineon Technologies
 ---
  
 ## About
- 
-I'm a computer science student based in Dresden, currently working as a working student at Infineon Technologies.\
+
 I enjoy creating things. 
 
 ---
